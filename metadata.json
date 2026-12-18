@@ -1,0 +1,6 @@
+{
+  "name": "Maths Mayhem 2.0 · VTU CSE 1BMATS101",
+  "description": "Mathematical computing workspace for VTU CSE Semester 1 (1BMATS101: Calculus and Linear Algebra) featuring 17 step-by-step symbolic, vector, and matrix solvers, 2D/3D plots, formula reference, practice problems, and offline OCR scanner.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

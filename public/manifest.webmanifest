@@ -1,0 +1,26 @@
+{
+  "name": "Maths Mayhem 2.0 · VTU CSE 1BMATS101",
+  "short_name": "Maths Mayhem",
+  "description": "Mathematical computing workspace for VTU CSE Semester 1 (1BMATS101: Calculus & Linear Algebra) with 17 step-by-step solvers, KaTeX formula reference, and 5-module practice centre.",
+  "start_url": "/MathsMayhem/",
+  "scope": "/MathsMayhem/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F0E7",
+  "theme_color": "#482B34",
+  "categories": ["education", "utilities"],
+  "icons": [
+    {
+      "src": "./logos/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logos/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
